@@ -360,6 +360,21 @@ menuToggle.addEventListener("click", () => {
 });
 
 
+// Menutup menu ketika link diklik
+const navLinks =
+    document.querySelectorAll(".nav-link");
+
+navLinks.forEach((link) => {
+
+    link.addEventListener("click", () => {
+
+        navMenu.classList.remove("active");
+
+    });
+
+});
+
+
 /* ========================================
    8. MENAMPILKAN DATA AWAL
 ======================================== */
