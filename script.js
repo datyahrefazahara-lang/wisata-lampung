@@ -55,6 +55,26 @@ const destinations = [
         tips: "Datang ketika cuaca cerah dan siapkan perlengkapan pribadi untuk aktivitas luar ruangan."
     },
 
+    {
+        id: 6,
+        name: "Pantai Sebalang",
+        location: "Tarahan, Lampung Selatan",
+        category: "Pantai",
+        image: "images/sebalang.jpg",
+        description: "Pantai Sebalang menawarkan suasana pantai yang santai dengan pemandangan laut yang menarik untuk menikmati waktu bersama keluarga dan teman.",
+        tips: "Jaga kebersihan pantai dan perhatikan kondisi cuaca sebelum berkunjung."
+    },
+
+    {
+        id: 7,
+        name: "Pantai Sari Ringgung",
+        location: "Pesawaran",
+        category: "Pantai",
+        image: "images/sari-ringgung.jpg",
+        description: "Pantai Sari Ringgung memiliki panorama laut yang indah dan berbagai aktivitas wisata bahari yang dapat dinikmati pengunjung.",
+        tips: "Gunakan perlengkapan yang sesuai untuk aktivitas pantai dan ikuti arahan petugas wisata."
+    },
+
 ];
 
 
