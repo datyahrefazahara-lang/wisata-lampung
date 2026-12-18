@@ -232,6 +232,41 @@ select {
 
 
 /* ========================================
+   5. SEARCH & FILTER
+======================================== */
+
+.filter-area {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.search-box {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 12px;
+    background: var(--white);
+    border: 1px solid #e5e5df;
+    border-radius: 5px;
+    padding: 0 18px;
+}
+
+.search-box span {
+    font-size: 25px;
+    color: var(--secondary);
+}
+
+.search-box input {
+    width: 100%;
+    padding: 15px 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+}
+
+/* ========================================
    7. ABOUT SECTION
 ======================================== */
 
