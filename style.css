@@ -321,6 +321,33 @@ select {
     padding: 23px;
 }
 
+.card-category {
+    color: var(--secondary);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--primary);
+    font-size: 21px;
+    margin: 12px 0 8px;
+}
+
+.card-location {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.card-description {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+}
+
 .empty-message {
     display: none;
     text-align: center;
