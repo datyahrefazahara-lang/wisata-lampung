@@ -300,6 +300,14 @@ select {
     box-shadow: 0 12px 30px rgba(0, 0, 0, .10);
 }
 
+.empty-message {
+    display: none;
+    text-align: center;
+    padding: 50px 0;
+    color: var(--muted);
+}
+
+
 /* ========================================
    7. ABOUT SECTION
 ======================================== */
