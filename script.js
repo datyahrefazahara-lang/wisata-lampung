@@ -309,6 +309,30 @@ function hideDetail() {
 closeModal.addEventListener("click", hideDetail);
 
 
+// Klik bagian luar modal
+detailModal.addEventListener("click", (event) => {
+
+    if (event.target === detailModal) {
+
+        hideDetail();
+
+    }
+
+});
+
+
+// Menutup modal dengan tombol ESC
+document.addEventListener("keydown", (event) => {
+
+    if (event.key === "Escape") {
+
+        hideDetail();
+
+    }
+
+});
+
+
 /* ========================================
    8. MENAMPILKAN DATA AWAL
 ======================================== */
