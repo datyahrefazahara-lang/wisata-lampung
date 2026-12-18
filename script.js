@@ -184,6 +184,54 @@ function displayDestinations(data) {
 
 
 /* ========================================
+   4. FITUR PENCARIAN DAN FILTER
+======================================== */
+
+function filterDestinations() {
+
+    const keyword =
+        searchInput.value.toLowerCase().trim();
+
+    const selectedCategory =
+        categoryFilter.value;
+
+
+    const filteredData = destinations.filter((item) => {
+
+        const matchKeyword =
+
+            item.name.toLowerCase().includes(keyword) ||
+
+            item.location.toLowerCase().includes(keyword) ||
+
+            item.category.toLowerCase().includes(keyword);
+
+
+        const matchCategory =
+
+            selectedCategory === "all" ||
+
+            item.category === selectedCategory;
+
+
+        return matchKeyword && matchCategory;
+
+    });
+
+
+    displayDestinations(filteredData);
+
+}
+
+
+// Event pencarian
+searchInput.addEventListener(
+    "input",
+    filterDestinations
+);
+
+
+/* ========================================
    8. MENAMPILKAN DATA AWAL
 ======================================== */
 
