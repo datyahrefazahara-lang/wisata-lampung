@@ -75,6 +75,16 @@ const destinations = [
         tips: "Gunakan perlengkapan yang sesuai untuk aktivitas pantai dan ikuti arahan petugas wisata."
     },
 
+    {
+        id: 8,
+        name: "Pulau Tegal Mas",
+        location: "Pesawaran",
+        category: "Pulau",
+        image: "images/tegal-mas.jpg",
+        description: "Pulau Tegal Mas menawarkan pemandangan laut yang jernih, suasana tropis, dan panorama pulau yang menarik untuk dikunjungi.",
+        tips: "Siapkan perlengkapan perjalanan dan pastikan transportasi laut tersedia."
+    }
+
 ];
 
 
