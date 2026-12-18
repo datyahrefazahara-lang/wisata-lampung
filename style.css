@@ -614,3 +614,28 @@ select {
 }
 
 
+/* ========================================
+   11. RESPONSIVE TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .destination-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-container {
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+}
+
+
