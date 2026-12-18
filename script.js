@@ -376,6 +376,27 @@ navLinks.forEach((link) => {
 
 
 /* ========================================
+   7. ACTIVE NAVIGATION
+======================================== */
+
+navLinks.forEach((link) => {
+
+    link.addEventListener("click", () => {
+
+        navLinks.forEach((nav) => {
+
+            nav.classList.remove("active");
+
+        });
+
+        link.classList.add("active");
+
+    });
+
+});
+
+
+/* ========================================
    8. MENAMPILKAN DATA AWAL
 ======================================== */
 
