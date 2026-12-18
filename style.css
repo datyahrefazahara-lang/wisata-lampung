@@ -263,3 +263,24 @@ select {
 }
 
 
+/* ========================================
+   8. CONTACT SECTION
+======================================== */
+
+.contact {
+    text-align: center;
+    background: var(--background);
+}
+
+.contact h2 {
+    line-height: 1.3;
+}
+
+.contact p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 20px auto 30px;
+}
+
+
