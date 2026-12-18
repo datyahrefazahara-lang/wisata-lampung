@@ -231,6 +231,13 @@ searchInput.addEventListener(
 );
 
 
+// Event filter kategori
+categoryFilter.addEventListener(
+    "change",
+    filterDestinations
+);
+
+
 /* ========================================
    8. MENAMPILKAN DATA AWAL
 ======================================== */
