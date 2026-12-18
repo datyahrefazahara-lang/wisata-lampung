@@ -402,3 +402,5 @@ navLinks.forEach((link) => {
 
 displayDestinations(destinations);
 
+console.log("Explore Lampung berhasil dijalankan!");
+console.log("Jumlah destinasi:", destinations.length);
