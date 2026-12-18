@@ -135,3 +135,29 @@ select {
     z-index: 2;
 }
 
+.hero-content {
+    max-width: 650px;
+    padding: 90px 0;
+}
+
+.hero-subtitle,
+.section-subtitle {
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #d6bd85;
+}
+
