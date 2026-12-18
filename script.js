@@ -107,3 +107,69 @@ const destinationCount =
 const emptyMessage =
     document.getElementById("emptyMessage");
 
+/* ========================================
+   3. MENAMPILKAN DESTINASI
+======================================== */
+
+function displayDestinations(data) {
+
+    destinationList.innerHTML = "";
+
+    // Membuat kartu destinasi
+    data.forEach((item) => {
+
+        const card = document.createElement("article");
+
+        card.className = "destination-card";
+
+        card.innerHTML = `
+
+            <div class="card-image-wrapper">
+
+                <img
+                    src="${item.image}"
+                    alt="${item.name}"
+                    class="destination-image"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x400?text=Foto+Wisata'"
+                >
+
+            </div>
+
+            <div class="card-content">
+
+                <span class="card-category">
+                    ${item.category}
+                </span>
+
+                <h3>${item.name}</h3>
+
+                <p class="card-location">
+                    📍 ${item.location}
+                </p>
+
+                <p class="card-description">
+                    ${item.description.substring(0, 100)}...
+                </p>
+
+                <button class="detail-btn" type="button">
+                    Explore More →
+                </button>
+
+            </div>
+
+        `;
+
+
+        destinationList.appendChild(card);
+
+    });
+
+}
+
+
+/* ========================================
+   8. MENAMPILKAN DATA AWAL
+======================================== */
+
+displayDestinations(destinations);
+
