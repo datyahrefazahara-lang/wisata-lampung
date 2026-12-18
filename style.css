@@ -312,3 +312,19 @@ select {
     line-height: 1.7;
 }
 
+.footer-links {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    color: #e1e7e1;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.footer-links a:hover {
+    color: var(--secondary);
+}
+
