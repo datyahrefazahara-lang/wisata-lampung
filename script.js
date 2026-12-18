@@ -45,6 +45,16 @@ const destinations = [
         tips: "Gunakan alas kaki yang tidak licin dan tetap berhati-hati ketika melewati jalur menuju air terjun."
     },
 
+    {
+        id: 5,
+        name: "Bukit Pangonan",
+        location: "Pringsewu",
+        category: "Alam",
+        image: "images/pangonan.jpg",
+        description: "Bukit Pangonan merupakan salah satu destinasi wisata alam dengan suasana perbukitan yang menarik untuk menikmati pemandangan dan bersantai.",
+        tips: "Datang ketika cuaca cerah dan siapkan perlengkapan pribadi untuk aktivitas luar ruangan."
+    },
+
 ];
 
 
