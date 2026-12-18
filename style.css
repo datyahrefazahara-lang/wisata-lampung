@@ -198,6 +198,31 @@ select {
 
 
 /* ========================================
+   4. SECTION HEADING
+======================================== */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+}
+
+.section-heading h2,
+.about-content h2,
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ========================================
    7. ABOUT SECTION
 ======================================== */
 
