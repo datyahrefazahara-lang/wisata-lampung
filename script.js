@@ -287,6 +287,15 @@ function showDetail(item) {
         item.tips;
 
 
+    // Google Maps
+    const mapsButton =
+        document.getElementById("modalMaps");
+
+    mapsButton.href =
+        "https://www.google.com/maps/search/?api=1&query=" +
+        encodeURIComponent(item.name + " " + item.location);
+
+
     // Menampilkan modal
     detailModal.style.display = "flex";
 
