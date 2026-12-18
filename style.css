@@ -187,3 +187,13 @@ select {
     transform: translateY(-3px);
 }
 
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 65px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #eeeeee;
+}
+
+
