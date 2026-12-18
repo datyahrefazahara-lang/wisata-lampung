@@ -284,3 +284,31 @@ select {
 }
 
 
+/* ========================================
+   10. FOOTER
+======================================== */
+
+.footer {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.footer-container {
+    padding: 55px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.footer .logo {
+    color: var(--white);
+}
+
+.footer-brand p {
+    font-size: 13px;
+    color: #d5ddd6;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
