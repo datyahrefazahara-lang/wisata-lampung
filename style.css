@@ -79,3 +79,19 @@ select {
     color: var(--secondary);
 }
 
+.nav-menu {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-link {
+    font-size: 14px;
+    color: var(--text);
+    transition: .3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--secondary);
+}
+
