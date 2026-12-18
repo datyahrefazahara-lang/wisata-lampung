@@ -95,3 +95,12 @@ select {
     color: var(--secondary);
 }
 
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
