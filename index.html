@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Lampung | Discover Hidden Paradise</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="#home" class="logo">
+                EXPLORE<span>LAMPUNG.</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#destinations" class="nav-link">Destinations</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Buka menu navigasi">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <span class="hero-subtitle">
+                    DISCOVER THE HIDDEN PARADISE
+                </span>
+
+                <h1>
+                    Explore The Beauty<br>
+                    Of <span>Lampung.</span>
+                </h1>
+
+                <p>
+                    Temukan keindahan alam Lampung,
+                    mulai dari pantai tersembunyi,
+                    pulau eksotis, hingga destinasi
+                    alam yang menakjubkan.
+                </p>
+
+                <a href="#destinations" class="btn-primary">
+                    Explore Destinations
+                    <span>→</span>
+                </a>
+
+            </div>
+
+            <div class="hero-bottom">
+                <span>DISCOVER • EXPERIENCE • ENJOY</span>
+                <span>01 / EXPLORE LAMPUNG</span>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= DESTINATION SECTION ================= -->
+    <section class="destinations section-padding" id="destinations">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="section-subtitle">
+                        EXPLORE THE NATURE
+                    </span>
+
+                    <h2>Popular Destinations</h2>
+
+                    <p>
+                        Temukan tempat terbaik untuk
+                        petualangan dan pengalaman baru.
+                    </p>
+                </div>
+
+                <span class="destination-count" id="destinationCount">
+                    08 DESTINATIONS
+                </span>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+            <div class="filter-area">
+
+                <div class="search-box">
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Cari destinasi wisata..."
+                    >
+                </div>
+
+                <select id="categoryFilter" class="category-filter">
+
+                    <option value="all">Semua Kategori</option>
+                    <option value="Pantai">Pantai</option>
+                    <option value="Pulau">Pulau</option>
+                    <option value="Air Terjun">Air Terjun</option>
+                    <option value="Alam">Wisata Alam</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- DESTINATION CARDS -->
+            <div class="destination-grid" id="destinationList">
+
+                <!-- Data destinasi akan ditampilkan melalui JavaScript -->
+
+            </div>
+
+            <div class="empty-message" id="emptyMessage">
+                Destinasi wisata tidak ditemukan.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section class="about section-padding" id="about">
+
+        <div class="container about-container">
+
+            <div class="about-image">
+
+                <img
+                    src="images/about-lampung.jpg"
+                    alt="Keindahan alam Lampung"
+                >
+
+                <div class="image-label">
+                    THE BEAUTY OF LAMPUNG
+                </div>
+
+            </div>
+
+
+            <div class="about-content">
+
+                <span class="section-subtitle">
+                    ABOUT EXPLORE LAMPUNG
+                </span>
+
+                <h2>
+                    Discover More,<br>
+                    Explore Further.
+                </h2>
+
+                <p>
+                    Explore Lampung merupakan platform informasi
+                    wisata yang memperkenalkan berbagai destinasi
+                    menarik di Provinsi Lampung.
+                </p>
+
+                <p>
+                    Kami menghadirkan informasi mengenai keindahan
+                    alam, lokasi, deskripsi, dan tips berkunjung
+                    agar perjalanan wisata menjadi lebih mudah
+                    dan menyenangkan.
+                </p>
+
+                <a href="#destinations" class="btn-secondary">
+                    Discover More →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="contact section-padding" id="contact">
+
+        <div class="container contact-container">
+
+            <span class="section-subtitle">
+                LET'S CONNECT
+            </span>
+
+            <h2>
+                Your Next Adventure<br>
+                Starts Here.
+            </h2>
+
+            <p>
+                Punya rekomendasi tempat wisata menarik
+                di Lampung? Kami ingin mengetahuinya!
+            </p>
+
+            <a href="mailto:explorelampung@example.com"
+               class="btn-primary">
+                Contact Us →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= DETAIL MODAL ================= -->
+    <div class="modal" id="detailModal">
+
+        <div class="modal-content">
+
+            <button
+                class="close-modal"
+                id="closeModal"
+                aria-label="Tutup detail"
+            >
+                &times;
+            </button>
+
+            <img
+                src=""
+                alt="Foto destinasi"
+                id="modalImage"
+                class="modal-image"
+            >
+
+            <div class="modal-body">
+
+                <span class="section-subtitle" id="modalCategory"></span>
+
+                <h2 id="modalName"></h2>
+
+                <p class="modal-location" id="modalLocation"></p>
+
+                <p id="modalDescription"></p>
+
+                <div class="modal-tips">
+                    <h3>Tips Berkunjung</h3>
+                    <p id="modalTips"></p>
+                </div>
+
+                <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn-secondary"
+                    id="modalMaps"
+                >
+                    Lihat Lokasi di Google Maps →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo">
+                    EXPLORE<span>LAMPUNG.</span>
+                </a>
+
+                <p>
+                    Discover the beauty of Lampung.
+                    Explore more, experience more.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 Explore Lampung.
+                All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
