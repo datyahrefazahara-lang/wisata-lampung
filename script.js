@@ -343,6 +343,24 @@ document.addEventListener("keydown", (event) => {
 
 
 /* ========================================
+   6. RESPONSIVE NAVIGATION
+======================================== */
+
+const menuToggle =
+    document.getElementById("menuToggle");
+
+const navMenu =
+    document.getElementById("navMenu");
+
+
+menuToggle.addEventListener("click", () => {
+
+    navMenu.classList.toggle("active");
+
+});
+
+
+/* ========================================
    8. MENAMPILKAN DATA AWAL
 ======================================== */
 
