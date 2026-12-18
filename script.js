@@ -88,3 +88,22 @@ const destinations = [
 ];
 
 
+/* ========================================
+   2. MENGAMBIL ELEMENT HTML
+======================================== */
+
+const destinationList =
+    document.getElementById("destinationList");
+
+const searchInput =
+    document.getElementById("searchInput");
+
+const categoryFilter =
+    document.getElementById("categoryFilter");
+
+const destinationCount =
+    document.getElementById("destinationCount");
+
+const emptyMessage =
+    document.getElementById("emptyMessage");
+
