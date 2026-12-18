@@ -295,6 +295,20 @@ function showDetail(item) {
 }
 
 
+// Fungsi menutup modal
+function hideDetail() {
+
+    detailModal.style.display = "none";
+
+    document.body.style.overflow = "auto";
+
+}
+
+
+// Tombol close
+closeModal.addEventListener("click", hideDetail);
+
+
 /* ========================================
    8. MENAMPILKAN DATA AWAL
 ======================================== */
