@@ -35,6 +35,16 @@ const destinations = [
         tips: "Bawa perlengkapan snorkeling, gunakan pelindung matahari, dan jangan merusak terumbu karang."
     },
 
+    {
+        id: 4,
+        name: "Air Terjun Putri Malu",
+        location: "Way Kanan",
+        category: "Air Terjun",
+        image: "images/putri-malu.jpg",
+        description: "Air Terjun Putri Malu menyuguhkan pemandangan air terjun yang dikelilingi pepohonan hijau dan suasana alam yang asri.",
+        tips: "Gunakan alas kaki yang tidak licin dan tetap berhati-hati ketika melewati jalur menuju air terjun."
+    },
+
 ];
 
 
