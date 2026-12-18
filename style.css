@@ -278,6 +278,29 @@ select {
 
 
 /* ========================================
+   6. DESTINATION CARDS
+======================================== */
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.destination-card {
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: .3s;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, .04);
+}
+
+.destination-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .10);
+}
+
+/* ========================================
    7. ABOUT SECTION
 ======================================== */
 
