@@ -161,3 +161,29 @@ select {
     color: #d6bd85;
 }
 
+.hero-content p {
+    max-width: 490px;
+    line-height: 1.9;
+    color: #eeeeee;
+    font-size: 15px;
+    margin-bottom: 32px;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    background: var(--secondary);
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.btn-primary:hover {
+    background: var(--primary);
+    transform: translateY(-3px);
+}
+
