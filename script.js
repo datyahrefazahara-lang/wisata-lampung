@@ -119,6 +119,18 @@ function displayDestinations(data) {
     destinationCount.textContent =
         `${String(data.length).padStart(2, "0")} DESTINATIONS`;
 
+    // Jika data kosong
+    if (data.length === 0) {
+
+        emptyMessage.style.display = "block";
+
+        return;
+
+    }
+
+    emptyMessage.style.display = "none";
+
+
     // Membuat kartu destinasi
     data.forEach((item) => {
 
