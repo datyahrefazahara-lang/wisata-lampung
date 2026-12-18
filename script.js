@@ -107,6 +107,13 @@ const destinationCount =
 const emptyMessage =
     document.getElementById("emptyMessage");
 
+const detailModal =
+    document.getElementById("detailModal");
+
+const closeModal =
+    document.getElementById("closeModal");
+
+
 /* ========================================
    3. MENAMPILKAN DESTINASI
 ======================================== */
