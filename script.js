@@ -25,6 +25,16 @@ const destinations = [
         tips: "Periksa kondisi cuaca sebelum perjalanan dan gunakan jasa perahu wisata yang terpercaya."
     },
 
+    {
+        id: 3,
+        name: "Pulau Pahawang",
+        location: "Pesawaran",
+        category: "Pulau",
+        image: "images/pahawang.jpg",
+        description: "Pulau Pahawang menawarkan keindahan laut, pasir putih, serta panorama bawah laut yang cocok untuk aktivitas snorkeling.",
+        tips: "Bawa perlengkapan snorkeling, gunakan pelindung matahari, dan jangan merusak terumbu karang."
+    },
+
 ];
 
 
