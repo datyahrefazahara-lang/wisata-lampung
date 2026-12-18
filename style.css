@@ -104,3 +104,34 @@ select {
 }
 
 
+/* ========================================
+   3. HERO SECTION
+======================================== */
+
+.hero {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+
+    background:
+        url("images/hero-lampung.jpg")
+        center/cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(13, 35, 24, .82),
+        rgba(13, 35, 24, .15)
+    );
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+}
+
