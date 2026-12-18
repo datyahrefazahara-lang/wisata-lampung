@@ -183,6 +183,17 @@ function displayDestinations(data) {
         `;
 
 
+        // Tombol detail
+        const detailButton =
+            card.querySelector(".detail-btn");
+
+        detailButton.addEventListener("click", () => {
+
+            showDetail(item);
+
+        });
+
+
         destinationList.appendChild(card);
 
     });
@@ -243,6 +254,45 @@ categoryFilter.addEventListener(
     "change",
     filterDestinations
 );
+
+
+/* ========================================
+   5. DETAIL DESTINASI / MODAL
+======================================== */
+
+function showDetail(item) {
+
+    // Foto
+    document.getElementById("modalImage").src =
+        item.image;
+
+    document.getElementById("modalImage").alt =
+        item.name;
+
+
+    // Informasi
+    document.getElementById("modalCategory").textContent =
+        item.category;
+
+    document.getElementById("modalName").textContent =
+        item.name;
+
+    document.getElementById("modalLocation").textContent =
+        "📍 " + item.location;
+
+    document.getElementById("modalDescription").textContent =
+        item.description;
+
+    document.getElementById("modalTips").textContent =
+        item.tips;
+
+
+    // Menampilkan modal
+    detailModal.style.display = "flex";
+
+    document.body.style.overflow = "hidden";
+
+}
 
 
 /* ========================================
