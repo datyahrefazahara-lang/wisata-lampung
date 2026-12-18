@@ -348,6 +348,22 @@ select {
     line-height: 1.7;
 }
 
+.detail-btn {
+    display: inline-block;
+    border: none;
+    background: none;
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 13px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.detail-btn:hover {
+    color: var(--secondary);
+}
+
 .empty-message {
     display: none;
     text-align: center;
