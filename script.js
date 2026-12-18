@@ -115,6 +115,10 @@ function displayDestinations(data) {
 
     destinationList.innerHTML = "";
 
+    // Menghitung jumlah destinasi
+    destinationCount.textContent =
+        `${String(data.length).padStart(2, "0")} DESTINATIONS`;
+
     // Membuat kartu destinasi
     data.forEach((item) => {
 
