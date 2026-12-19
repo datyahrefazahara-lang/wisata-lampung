@@ -20,7 +20,7 @@ const destinations = [
         name: "Teluk Kiluan",
         location: "Kelumbayan, Tanggamus",
         category: "Pantai",
-        image: "images/teluk-kiluan.jpg",
+        image: "images/teluk-kiluan.jpeg",
         description: "Teluk Kiluan merupakan destinasi wisata bahari dengan pemandangan teluk yang indah, air laut yang jernih, dan suasana alam yang menenangkan.",
         tips: "Periksa kondisi cuaca sebelum perjalanan dan gunakan jasa perahu wisata yang terpercaya."
     },
@@ -50,7 +50,7 @@ const destinations = [
         name: "Bukit Pangonan",
         location: "Pringsewu",
         category: "Alam",
-        image: "images/pangonan.jpg",
+        image: "images/bukit-pangonan.jpeg",
         description: "Bukit Pangonan merupakan salah satu destinasi wisata alam dengan suasana perbukitan yang menarik untuk menikmati pemandangan dan bersantai.",
         tips: "Datang ketika cuaca cerah dan siapkan perlengkapan pribadi untuk aktivitas luar ruangan."
     },
@@ -60,7 +60,7 @@ const destinations = [
         name: "Pantai Sebalang",
         location: "Tarahan, Lampung Selatan",
         category: "Pantai",
-        image: "images/sebalang.jpg",
+        image: "images/pantai-sebalang.jpeg",
         description: "Pantai Sebalang menawarkan suasana pantai yang santai dengan pemandangan laut yang menarik untuk menikmati waktu bersama keluarga dan teman.",
         tips: "Jaga kebersihan pantai dan perhatikan kondisi cuaca sebelum berkunjung."
     },
